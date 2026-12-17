@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "devloperportfolio",
+			"path": "../../.vscode/devloperportfolio"
+		}
+	],
+	"settings": {}
+}
